@@ -1,3 +1,17 @@
+# Syndustry AISA Online Pre-Exam V3.1 — Graphic Integration
+
+29 December 2026 | Candidate for staging; not deployed.
+
+## V3.1 changes
+- V3.0 is the master; membership.js and style.css are byte-identical.
+- Three home template lines in app.js integrate team B artwork and chapter layout. All exam and membership handlers remain V3.0.
+- exam-graphic.css activates only for authenticated exam selection, exam and result DOM views; login, registration, portal and admin retain V3.0.
+- Supabase RPC is the only question source. Never upload questions.json or PRIVATE BACKEND to the website.
+- Graphic assets must be uploaded alongside index.html. No SQL changes.
+- The poster includes a static 452 count; if the live count changes, the exam selection UI overlays the current number. Chapter counts and settings are live.
+- Test on a staging URL and verify with test accounts before production replacement. See TESTING.md.
+
+## V3.0 documentation (retained for reference)
 # Syndustry AISA Online Pre-Exam V3.0 — Membership Edition
 29 December 2026 | Implemented prototype, not deployed.
 
